@@ -1,4 +1,3 @@
- 
 ---
 title: Aiming for non-duality when working in software
 date: 2026-12-07
