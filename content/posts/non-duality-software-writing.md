@@ -38,7 +38,7 @@ task, and yet I feel like I am reading a program that is doing something way mor
 I can either completely hand over stuff to the tool, to make these minor changes, or start from scratch myself. I don't like either state. 
  
 So, what's the solution? I think for me the solution is to be completely intentional about every step I am taking when generating some code. 
-How does that look like? I am not sure again. I persisted with the tool, and completely switched to english as my language and not deciding 
+How does that look like? I am not sure again. I persisted with the tool, and completely switched to English as my language and not deciding 
 to do any change by hand and it's carrying on doing what i want it to do. So, where do I end up? In fact, i would say, since i am not 
 writing the code, my brain can now focus on the analysis of the output of the program - not for understanding the program mind you - but for 
 tweaking the output. I reason I am stating this is, I have completely done away with the idea that I am going to be making updates to this code by hand. A certain freedom then is felt.
