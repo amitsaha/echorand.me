@@ -212,7 +212,8 @@ So, for me I think I have zoned in on the following one line statements summariz
 I have been mulling over:
  
 1. The loss of understanding of what I am doing
-2. The loss of inherent dignity of doing the work itself and playing a role in the result
+2. The loss of inherent dignity of doing the work itself and playing a role in the result, and thus 
+   not take an inherent pride and accountability of the work
 3. The feeling of alienation with the system I am building
  
 The third point I believe automatically results from (1) and (2). 
@@ -235,7 +236,6 @@ Going back to Peter Naur’s abstract from his paper:
 The kind of code bases I have in mind are those that are long lived. Throwing away the idea that humans are not going to be involved
 at all in the code modification process, what can a human do to continue co-working with generated code? 
  
- 
 In [Making things hard on yourself, but in a good way: Creating desirable difficulties to enhance learning](https://psycnet.apa.org/record/2011-19926-008),
 the authors propose that introducing "desirable difficulties" into the learning process might enhance the learning process. Bjork and Bjork refer to the
 difference between performance and learning,  retrieval strength and storage strength. Perhaps the only relevance, a very key one that I found was
@@ -247,4 +247,41 @@ similar to how when someone joins a new project or team, the easy bugs, the good
 becoming familiar with the code base.
  
 The other idea that I am exploring adjacently is that of ideas from "chaos engineering" to automatically introduce faults in a codebase and 
-then test oneself to fix that issue.
+then manually force oneself to fix that issue.
+
+## How to learn or teach yourself to lead to understanding?
+
+One key aspect that's implicit in the proposals above is the proces of how does one approach learning of any new concept? This is nothing
+specific to working with generated code.
+
+I came across this paper [Cognitive Apprenticeship: Making Thinking Visible](https://www.psy.lmu.de/isls-naples/intro/all-webinars/collins/cognitive-apprenticeship.pdf).
+It was published in the 1991 issue of the American Educator. Collins, Brown and Holum proposes an idea of learning
+based on apprenticeship. They propose "Principles for designing cognitive apprenticeship environments":
+
+1. Content
+2. Method
+3. Sequencing
+4. Sociology
+
+I feel like there is something in here that can be borrowed when learning in an AI assisted environment.
+
+The suggestions for "Sequencing" especially stood out to me, because I have personally always approached my learning
+and consequently educating/teaching. I wrote [On my learning style and a new book!](https://echorand.me/posts/on-my-learning-style/)
+5 years back describing how i have without learning from someone, identified that i love learning about the big picture first:
+
+> My approach to learning after the first 10-12 years of cramming in early schooling years to get good scores in exams have been 
+> really to build things first and then seek out the finer details of what constituted the building
+
+I feel the sequencing principle of "Global before local skills" really is describing this.
+
+In "Method", "Exploration" is a principle proposed - where the teacher invites students to pose and solve their own problems.
+I am thinking perhaps, one can be their teacher - when working with AI generated code and this ties to the idea of introducing
+desirable difficulties.
+
+
+## Summary
+
+This has been a post which describes really a braindump, but hopefully some coherence is found. I am trying to reach a certain point of
+co-existence, rather than a complete surrender or a complete dismissal.
+
+
