@@ -11,12 +11,6 @@
     </header>
     {{- .Content -}}
     {{- if eq .Section "posts" -}}
-    <details>
-        <summary>Ask Tiny LLM about this post (optional)</summary>
-        <p>
-            <a href="/tiny-llm/?source={{ .RelPermalink | urlquery }}">Open Tiny LLM Lab with this post preloaded</a>
-        </p>
-    </details>
     {{- end -}}
 </article>
 <footer id="footer">

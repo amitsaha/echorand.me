@@ -72,23 +72,6 @@ lastmod = ["lastmod", ":fileModTime", ":default"]
     weight = 40
 
 [[menu.main]]
-    name = "Client side LLM demos"
-    identifier = "client-side-llm-demos"
-    weight = 50
-
-[[menu.main]]
-    name = "Tiny LLM Lab"
-    url = "/tiny-llm"
-    parent = "client-side-llm-demos"
-    weight = 1
-
-[[menu.main]]
-    name = "LLM based decision making"
-    url = "/llm-based-decision-making"
-    parent = "client-side-llm-demos"
-    weight = 2
-
-[[menu.main]]
     name = "Categories"
     url = "/categories"
     weight = 60

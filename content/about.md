@@ -5,10 +5,15 @@ date: 2024-08-09T10:53:16+10:00
 
 # About me
 
-Hello, My name is Amit Saha. See my [LinkedIn](https://www.linkedin.com/in/amitsaha0) profile for my work/education experiences in technology
-and elsewhere.
+Hello, My name is Amit Saha. See my [LinkedIn](https://www.linkedin.com/in/amitsaha0) profile for my work/education experiences in
+technology, research and allied healthcare. I am working/studying towards becoming a person who understands technology enough to ask
+the right questions in forums where technology are being rolled out without due dilligence and the right questions asked. The kind
+of work Virginia Eubanks and Cathy O'Neil have talked about and surfaced to the wider world.
 
-I may be available for your next project via my company, [Common Loop Works](https://www.commonloopworks.com/).
+All content on this website is written by hand. I use AI for occassionally updating the 
+theme/style and other plumbing around the hosting of this blog.
+
+# Published work and talks
 
 You may be interested in learning more about [articles, books and other training materials](../writings-trainings/)
 I have authored. I also share things I learn via [presenting](../talks/) at various conferences and meetup groups.
@@ -22,10 +27,11 @@ profile.
 
 You can contact me via [email](mailto:mail@echorand.me) or message me on [LinkedIn](https://www.linkedin.com/in/amitsaha0).
 
+I may be available for your next project via my company, [Common Loop Works](https://www.commonloopworks.com/).
 
 # Elsewhere on the internet
 
-- Websites: practicalgobook.net, echorand.me, securebasefoundation.org, commonloopworks.com
+- Websites: practicalgobook.net, echorand.me, securebasefoundation.org, commonloopworks.com, sourcekeeping.com
 - [GitHub](https://github.com/amitsaha)
 - [Substack](https://substack.com/@amitsaha) (non technology/software)
 - NOT USED: [Twitter](http://twitter.com/echorand)
@@ -55,7 +61,8 @@ Over the years, I have contributed code/docs to various projects:
 # This blog
 
 This blog is generated using [Hugo](https://gohugo.io) and hosted on 
-[GitHub pages](https://github.com/amitsaha/amitsaha.github.io) powered via [GitHub actions](https://github.com/amitsaha/echorand.me/blob/master/.github/workflows/main.yml). 
+[GitHub pages](https://github.com/amitsaha/amitsaha.github.io) powered via 
+[GitHub actions](https://github.com/amitsaha/echorand.me/blob/master/.github/workflows/main.yml). 
 
 The publishing flow for me looks like this:
 
@@ -68,4 +75,4 @@ The publishing flow for me looks like this:
 
 # Subscribe
 
-You can subscribe to blog posts via [RSS](https://echorand.me/index.xml) and/or also sign up to my [newsletter](https://buttondown.email/echorand.me).
+You can subscribe to blog posts via [RSS](https://echorand.me/index.xml).

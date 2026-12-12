@@ -1,10 +1,21 @@
 ---
 title: Aiming for non-duality when working in software
-date: 2026-12-07
+date: 2026-12-11
 categories:
 -  software
-draft: true
 ---
+
+This post is a follow up to my [previous post](https://echorand.me/posts/learning-and-current-software-development/) on how I am trying to 
+understand my feelings towards AI tools for work and trying to figure out a way to co-exist while holding dear what I value about work. 
+If you haven't read it, feel free to, but it is not needed to read this post or make sense of it.
+
+- [Besides understanding](#besides-understanding)
+  - [Verification as the new model of operation](#verification-as-the-new-model-of-operation)
+  - [Dignity of work](#dignity-of-work)
+- [Working with generated code while aiming for non-duality](#working-with-generated-code-while-aiming-for-non-duality)
+- [How to learn or teach yourself to lead to understanding?](#how-to-learn-or-teach-yourself-to-lead-to-understanding)
+- [Summary](#summary)
+
  
 Today, as I am working with some code, I reached a realization that I am feeling a certain oneness with the program. I know what I am
 currently doing, or trying to do, and i know what the surrounding code that is visible in my editor. A certain understanding
@@ -71,30 +82,30 @@ The first idea that I want to dissect a bit is that of _verification_. It appear
 2. You, human, verify it via manually looking at the change to make sure it makes sense
 3. Go back to (1) when a new bug/feature request comes in
  
-The idea appears to be that, that this workflow/process is _sufficient_ to ship the bug fix or feature and understand what's happening. I suppose if we didn't
-care about understanding, we would completely bypass (2) and not bother with code reviews, etc. But there appears to be some sort of
+The idea appears to be that, that this workflow/process is _sufficient_ to ship the bug fix or feature and understand what's happening. I suppose 
+if we didn't care about understanding, we would completely bypass (2) and not bother with code reviews, etc. But there appears to be some sort of
 a realization and consensus in the broader industry that we need to at least perform (2), just in case and also continue to understand
 the changes that are being made.
  
-Overall, I think that's just a false sense of security we are trying to give ourselves. When I do it myself, I know that's what I am doing.
- 
+Overall, I think that's just a false sense of security we are trying to give ourselves. When I do it myself, I know that's what I am doing. 
 I am not fooling myself that I am understanding what just happened. So, to summarize the point I am trying to make here is:
  
 _verification is neither a gain of knowledge nor understanding_
  
 Knowledge gain or understanding happens when one is actively involved in something, churning out the CPU that all humans are born with. 
- 
-Without that, we are just pretending that we understand something or know something. Peter Naur in his essay “Programming as theory building
-“ written in 1985 wrote:
+Without that, we are just pretending that we understand something or know something. Peter Naur in his essay "Programming as theory building"
+written in 1985 wrote:
  
 > Accepting that programs will not only have to be designed and produced, but also modified so as to cater for changing demands, 
 > it is concluded that the proper, primary aim of programming is, not to produce programs, but to have the programmers build theories 
 > of the manner in which the problems at hand are solved by program execution.
  
-According to Peter Naur, thus, “..but to have the programmers build theories of the manner in which the problems at hand 
-are solved by program execution.”  I believe what Peter Naur is trying to convey here is the program is solving a real world problem
-and the act of programming is how this program is solving the end problem. And the programmer, by building this program to solve the
-problem build a theory - an understanding of the problem that is being solved.
+According to Peter Naur, thus, "..but to have the programmers build theories of the manner in which the problems at hand 
+are solved by program execution."  
+
+I believe what Peter Naur is trying to convey here is the program is solving a real world problem
+and the act of programming is how this program is solving the end problem. And the programmer, by building this program 
+to solve the problem build a theory - an understanding of the problem that is being solved.
  
 I do not think that verification is the way to build this theory, the theory is built when a programmer is an active participant in building the 
 program. The full paper is viewable [here]( https://pages.cs.wisc.edu/~remzi/Naur.pdf) and there are various other aspects that are relevant to 
@@ -103,7 +114,7 @@ is that programs are written to be modifiable, and built upon incrementally.
  
 Another article that I would like to refer to and touch upon is from the world of mathematics. This article, is titled 
 [verification is not knowledge](https://blog.cosmos-institute.org/p/verification-is-not-knowledge) refers to an essay written in 
-1994 [On Proof and Progress in Mathematics] (https://arxiv.org/pdf/math.ho/9404236) among more contemporary resources.
+1994 [On Proof and Progress in Mathematics](https://arxiv.org/pdf/math.ho/9404236) among more contemporary resources.
  
 From “Verification is not knowledge”, the following stands out as relevant to my post:
  
@@ -127,7 +138,7 @@ From “Verification is not knowledge”, the following stands out as relevant t
 > weakness in the trial itself. A paper whose authors can’t explain its claims leaves no one to consult if those claims fail.
  
  
-"They are less about anyone’s mental state than about what happens when something goes wrong” – this is a statement that I see as the real crux 
+"They are less about anyone’s mental state than about what happens when something goes wrong" – this is a statement that I see as the real crux 
 of why I am really trying to understand my own focus on the loss of understanding when it comes to using AI tools for knowledge work of any kind.
  
  
@@ -159,10 +170,14 @@ they are fully capable of generating correct work.
 > potential for transformative criticism, which is what sustains our notions of “objective” results in the first place.
  
 > we continue to appeal to value-free ideals that frame correctness as all that matters, we will keep building tools that prioritize answers while neglecting the truth-seeking and understanding of the people who can make them count.
+>
+
+The above passages tie in to the accountability aspects of generated work. Who is accountable for it? I, when faced with very thorough analysis
+from someone I know uses AI for his work, am in two minds - who should I ask the hard questions? Can I ask the hard questions to the person who i
+know used AI to come up with the analysis? I guess I can, since he is the one presenting it to me.
  
  
- 
-## Dignity of work
+### Dignity of work
  
 In the lecture, [The Tyranny of Merit](https://www.youtube.com/watch?v=m65067cigHI), Michael Sandel refers to the concept of
 "Dignity of work". He is referring to it in the context of if meritrocracy is good enough for a fairer society. One of the points
@@ -278,10 +293,7 @@ In "Method", "Exploration" is a principle proposed - where the teacher invites s
 I am thinking perhaps, one can be their teacher - when working with AI generated code and this ties to the idea of introducing
 desirable difficulties.
 
-
 ## Summary
 
-This has been a post which describes really a braindump, but hopefully some coherence is found. I am trying to reach a certain point of
+This post describes really a braindump, but hopefully some coherence is found. I am trying to reach a certain point of
 co-existence, rather than a complete surrender or a complete dismissal.
-
-
