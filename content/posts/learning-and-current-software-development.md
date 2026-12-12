@@ -16,6 +16,15 @@ to both of them as computer programming for the rest of this post.
 I will leave out all the career trajectory, progression, junior, senior, principal, senior, architect, promotions, etc 
 out of this post.
 
+- [Introduction](#introduction)
+- [Third party libraries](#third-party-libraries)
+- [Autocompletion, snippets etc](#autocompletion-snippets-etc)
+- [AI and Inline code suggestions](#ai-and-inline-code-suggestions)
+- [Agentic software development](#agentic-software-development)
+- [Writing books and creating teaching materials](#writing-books-and-creating-teaching-materials)
+- [Conclusion](#conclusion)
+
+
 ## Introduction
 
 So, computer programming. I have been programming in one form or another since 1995. My first program that i can remember

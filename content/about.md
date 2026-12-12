@@ -6,7 +6,7 @@ date: 2024-08-09T10:53:16+10:00
 # About me
 
 Hello, My name is Amit Saha. See my [LinkedIn](https://www.linkedin.com/in/amitsaha0) profile for my work/education experiences in
-technology, research and allied healthcare. I am working/studying towards becoming a person who understands technology enough to ask
+technology, research and psychotherapy. I am working/studying towards becoming a person who understands technology enough to ask
 the right questions in forums where technology are being rolled out without due dilligence and the right questions asked. The kind
 of work Virginia Eubanks and Cathy O'Neil have talked about and surfaced to the wider world.
 
