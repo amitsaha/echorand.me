@@ -5,7 +5,7 @@ categories:
 -  software
 ---
 
-Last week, I was attending a webinar organized by the Australian Business Council - "How AI is changing cyber defence." where Open AI employees was presenting how business owners can use OpenAI tools for defending ourselves against the cyber attacks. Despite my hyper sensitivity to irony, or shall we call it satire? I thought, okay i will learn a few things. And I did learn a few things.
+Last week, I was attending a webinar organized by the Business Council of Australia - "How AI is changing cyber defence." where Open AI employees was presenting how business owners can use OpenAI tools for defending ourselves against the cyber attacks. Despite my hyper sensitivity to irony, or shall we call it satire? I thought, okay i will learn a few things. And I did learn a few things.
 
 However, what stood out to be was one of the three engineers presenting their tools - and saying that he is really excited about the focus on cyber security, for once and that it is really exciting to see that the industry is taking notice - i imagine he must be feeling vindicated that his job, potentially in threat management, etc is getting its recognition.
 
