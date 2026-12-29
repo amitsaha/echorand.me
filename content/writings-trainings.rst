@@ -4,13 +4,18 @@ aliases:
 - /pages/articles.html
 ---
 
-
 *Books*
 
 - `Practical Go - Building Scalable Network and Non-Network Applications <https://practicalgobook.net/>`__ (2021)
 - `Doing Math with Python <http://doingmathwithpython.github.io>`__ (2015)
 - `Write Your First Program <http://phindia.com/saha/>`__ (2012)
 
+*Recent research publications*
+
+Period: 2024 - Present
+
+- (Preprint) `A framework for post deployment fairness auditing in AI-based clinical decision support system <https://www.medrxiv.org/content/10.64898/2026.12.27.26371567v1>`__ 
+- `Fairness in multimodal machine learning applications in clinical decision support: a systematic review <https://www.nature.com/articles/s41746-026-03000-x>`__ 
 
 *Manning Live Projects*
 
@@ -41,11 +46,6 @@ Years Active: 2007 - Present
 Previous writings page: https://amitksaha.wordpress.com/writings/
 
 *Research publications*
-
-Period: 2024 - Present
-
-- `Fairness in multimodal machine learning applications in clinical decision support: a systematic review <https://www.nature.com/articles/s41746-026-03000-x>`__
-
 
 Period: 2009 - 2012
 
