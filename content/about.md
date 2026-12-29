@@ -33,7 +33,7 @@ I may be available for your next project via my company, [Common Loop Works](htt
 
 - Websites: practicalgobook.net, echorand.me, securebasefoundation.org, commonloopworks.com, sourcekeeping.com
 - [GitHub](https://github.com/amitsaha)
-- [Substack](https://substack.com/@amitsaha) (non technology/software)
+- [Substack](https://substack.com/@amitsaha) (non technology writings and photos)
 - NOT USED: [Twitter](http://twitter.com/echorand)
 - NOT USED:[Reddit](https://www.reddit.com/user/echorand)
 - NOT USED:[Hacker News](https://news.ycombinator.com/user?id=echorand)
