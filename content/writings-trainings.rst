@@ -14,8 +14,8 @@ aliases:
 
 Period: 2024 - Present
 
-- (Preprint) `A framework for post deployment fairness auditing in AI-based clinical decision support system <https://www.medrxiv.org/content/10.64898/2026.12.27.26371567v1>`__ 
-- `Fairness in multimodal machine learning applications in clinical decision support: a systematic review <https://www.nature.com/articles/s41746-026-03000-x>`__ 
+- (Preprint) `A framework for post deployment fairness auditing in AI-based clinical decision support system <https://www.medrxiv.org/content/10.64898/2026.12.27.26371567v1>`__ (2026)
+- `Fairness in multimodal machine learning applications in clinical decision support: a systematic review <https://www.nature.com/articles/s41746-026-03000-x>`__ (2026)
 
 *Manning Live Projects*
 
