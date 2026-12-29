@@ -6,11 +6,13 @@ aliases:
 
 *Books*
 
+Years Active: 2012 - Present
+
 - `Practical Go - Building Scalable Network and Non-Network Applications <https://practicalgobook.net/>`__ (2021)
 - `Doing Math with Python <http://doingmathwithpython.github.io>`__ (2015)
 - `Write Your First Program <http://phindia.com/saha/>`__ (2012)
 
-*Recent research publications*
+*Recent Research Publications*
 
 Period: 2024 - Present
 
@@ -18,6 +20,8 @@ Period: 2024 - Present
 - `Fairness in multimodal machine learning applications in clinical decision support: a systematic review <https://www.nature.com/articles/s41746-026-03000-x>`__ (2026)
 
 *Manning Live Projects*
+
+Years Active: 2021 - 2024
 
 These live projects aim to help you build something while you learn more of the Go programming language and ecosystem:
 
@@ -29,7 +33,7 @@ These live projects aim to help you build something while you learn more of the 
 
 *Software publications*
 
-Years Active: 2007 - Present
+Years Active: 2006 - 2022
 
 - `Middleware for web applications <https://github.com/readme/guides/middleware-for-web-applications>`__
 - `Best practices for container compliance <https://increment.com/containers/container-compliance/>`__
