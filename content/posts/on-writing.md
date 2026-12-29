@@ -34,7 +34,9 @@ as will be illustrated via my other posts.
 
 ----
 
-What started off as a desperateness to be seen, writing has now become a way for me to gather myself, get some zen in my life. And I am amazed at how long I have been actually writing.
+What started off as a desperateness to be seen by others, writing has now become a way for me to gather myself, get some zen in my life, perhaps be seen by myself. 
+And I am amazed at how long I have been actually writing. 
+
 Writing is how I make sense of something - both in my internal emotional world and in the technical world. Of course, it has been a privilege to be able to offer something to the world
 in terms of blog posts, articles, training materials and books and i have heard from readers who have found my material useful.
 
