@@ -12,9 +12,11 @@ Years Active: 2012 - Present
 - `Doing Math with Python <http://doingmathwithpython.github.io>`__ (2015)
 - `Write Your First Program <http://phindia.com/saha/>`__ (2012)
 
-*Recent Research Publications*
+*Research publications*
 
-Period: 2024 - Present
+Current research focus:  Fairness of machine learning solutions in clinical decision support
+
+Years Active: 2024 - Present
 
 - (Preprint) `A framework for post deployment fairness auditing in AI-based clinical decision support system <https://www.medrxiv.org/content/10.64898/2026.12.27.26371567v1>`__ (2026)
 - `Fairness in multimodal machine learning applications in clinical decision support: a systematic review <https://www.nature.com/articles/s41746-026-03000-x>`__ (2026)
@@ -49,9 +51,9 @@ Years Active: 2006 - 2022
 
 Previous writings page: https://amitksaha.wordpress.com/writings/
 
-*Research publications*
+*Research publications on optimization using evolutionary algorithms*
 
-Period: 2009 - 2012
+Years Active: 2009 - 2012
 
 - `Practical Design Optimization Techniques <https://trove.nla.gov.au/work/173982059?q&versionId=252600574>`__
 - `Multimodal Optimization Using a Bi-Objective Evolutionary Algorithm <https://www.mitpressjournals.org/doi/10.1162/EVCO_a_00042>`__
