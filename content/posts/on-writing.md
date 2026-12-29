@@ -37,3 +37,10 @@ as will be illustrated via my other posts.
 What started off as a desperateness to be seen, writing has now become a way for me to gather myself, get some zen in my life. And I am amazed at how long I have been actually writing.
 Writing is how I make sense of something - both in my internal emotional world and in the technical world. Of course, it has been a privilege to be able to offer something to the world
 in terms of blog posts, articles, training materials and books and i have heard from readers who have found my material useful.
+
+This year:
+
+1. I met a person on substack whose sons used the french translation of Doing Math With Python
+2. I gave a copy of Doing Math with Python to a 10 year old kid who is using it to learn and program in Python
+3. I heard from one person who found Practical Go and my manning live projects useful
+
