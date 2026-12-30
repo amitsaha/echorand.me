@@ -5,7 +5,7 @@ categories:
 -  software
 ---
 
-My first public writing published elsewhere was in _Linux Gazette_ in 2006 - 20 years back. Thanks Ben for the break. 
+My first public writing published elsewhere other than one of my person blogs was in _Linux Gazette_ in 2006 - 20 years back. Thanks Ben for the break. 
 
 My [first article](https://linuxgazette.net/128/saha.html) was on writing a packet sniffer in C. As you will see when you visit the article, the article was removed 
 because somebody had reported (i know who it was; there was no reason to hide) 
