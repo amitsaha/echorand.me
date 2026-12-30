@@ -29,6 +29,13 @@ You can contact me via [email](mailto:mail@echorand.me) or message me on [Linked
 
 I may be available for your next project via my company, [Common Loop Works](https://www.commonloopworks.com/).
 
+# Media/Organizations/Newsletter appearances
+
+Volunteering
+
+- [The Smith Family Charity Annual Report, 2026](https://www.thesmithfamily.com.au/-/media/files/about-us/our-finances/25-26-annual-report/annual-report-25-26-the-smith-family.pdf?trk=public_post_comment-text)
+- [Education and Empathy](https://www.nsw.gov.au/community-services/volunteering/celebrate-our-volunteers/volunteer-stories/education-and-empathy)
+ 
 # Elsewhere on the internet
 
 - Websites: practicalgobook.net, echorand.me, securebasefoundation.org, commonloopworks.com, sourcekeeping.com
@@ -38,40 +45,6 @@ I may be available for your next project via my company, [Common Loop Works](htt
 - NOT USED:[Reddit](https://www.reddit.com/user/echorand)
 - NOT USED:[Hacker News](https://news.ycombinator.com/user?id=echorand)
 - NOT USED:[Keybase](https://keybase.io/amitsaha)
-
-# Open source contributions
-
-Over the years, I have contributed code/docs to various projects:
-
-- NetBeans IDE (Java)
-- SymPy (Python)
-- CPython (Python)
-- NLog (C sharp)
-- Statsd exporter (Go)
-- Vector (Rust)
-- Inspec (Ruby)
-- Pyodide (Python)
-- Go
-- Envoy proxy (Only docs so far)
-- Docker compose (Go)
-- Spinnaker (Java, Kotlin)
-
-(My email address for these commits would be mail@echorand.me, amitsaha.in@gmail.com, amitksaha@netbeans.org or asaha@atlassian.com)
-
-# This blog
-
-This blog is generated using [Hugo](https://gohugo.io) and hosted on 
-[GitHub pages](https://github.com/amitsaha/amitsaha.github.io) powered via 
-[GitHub actions](https://github.com/amitsaha/echorand.me/blob/master/.github/workflows/main.yml). 
-
-The publishing flow for me looks like this:
-
-1. I write my new content as a Markdown file and push a new commit with my changes
-1. (1) triggers a build - a GitHub action action
-1. A Docker image containing `hugo` is built using a custom [Dockerfile](https://github.com/amitsaha/echorand.me/blob/master/Dockerfile)
-1. The image is then run to generate the website source
-1. The generated website source is then pushed to [amitsaha.github.io](https://github.com/amitsaha/amitsaha.github.io)
-
 
 # Subscribe
 
